@@ -44,7 +44,7 @@ export default function ConfiguratorTeaser() {
         onPointerLeave={handlePointerLeave}
       >
         <motion.img
-          src="/assets/images/configurator-render.png"
+          src={`${import.meta.env.BASE_URL}assets/images/configurator-render.png`}
           alt="Porsche 911 — configurador de cores"
           loading="lazy"
           style={{

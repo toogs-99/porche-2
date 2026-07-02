@@ -51,7 +51,7 @@ export default function ParallaxContact() {
     >
       <motion.div aria-hidden="true" style={{ y: bgY }} className="absolute inset-0">
         <img
-          src="/assets/images/contact-showroom.png"
+          src={`${import.meta.env.BASE_URL}assets/images/contact-showroom.png`}
           alt=""
           loading="lazy"
           className="h-[calc(100%+10rem)] w-full object-cover"

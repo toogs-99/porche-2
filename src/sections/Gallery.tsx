@@ -24,28 +24,28 @@ export default function Gallery() {
 
         <div role="list" className="grid grid-cols-12 gap-4 md:auto-rows-[14rem]">
           <GalleryTile
-            src="/assets/images/gallery-exterior.png"
+            src={`${import.meta.env.BASE_URL}assets/images/gallery-exterior.png`}
             alt="Porsche 911 2026 — silhueta exterior GT Silver"
             caption="Silhueta Exterior · GT Silver Metallic"
             depth={70}
             className="col-span-12 md:col-span-7 md:row-span-2"
           />
           <GalleryTile
-            src="/assets/images/gallery-cockpit.png"
+            src={`${import.meta.env.BASE_URL}assets/images/gallery-cockpit.png`}
             alt="Porsche 911 2026 — cockpit PDK interior"
             caption="Cockpit · PDK · Race-Tex"
             depth={45}
             className="col-span-12 sm:col-span-6 md:col-span-5"
           />
           <GalleryTile
-            src="/assets/images/gallery-brake.png"
+            src={`${import.meta.env.BASE_URL}assets/images/gallery-brake.png`}
             alt="Porsche 911 — freio cerâmico PCCB detalhe"
             caption="Freios PCCB Cerâmicos"
             depth={80}
             className="col-span-12 sm:col-span-6 md:col-span-5"
           />
           <GalleryTile
-            src="/assets/images/gallery-emblem.png"
+            src={`${import.meta.env.BASE_URL}assets/images/gallery-emblem.png`}
             alt="Emblema Porsche — crest em aço escovado"
             caption="Crest · Aço Escovado"
             depth={55}

@@ -42,8 +42,8 @@ export default function Hero() {
           <video
             ref={videoRef}
             className="h-full w-full object-cover"
-            src="/assets/video/hero.mp4"
-            poster="/assets/images/hero-poster.png"
+            src={`${import.meta.env.BASE_URL}assets/video/hero.mp4`}
+            poster={`${import.meta.env.BASE_URL}assets/images/hero-poster.png`}
             muted
             playsInline
             preload="auto"
