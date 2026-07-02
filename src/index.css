@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-onyx: #050505;
+  --color-accent-red: #e10600;
+  --font-display: "Outfit", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+:root {
+  --bg-onyx: #050505;
+  --accent-red: #e10600;
+  --accent-red-glow: rgba(225, 6, 0, 0.35);
+  --accent-red-dim: rgba(225, 6, 0, 0.15);
+
+  --glass-bg: rgba(0, 0, 0, 0.4);
+  --glass-border: rgba(255, 255, 255, 0.1);
+
+  --ease-out-porsche: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-porsche: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg-onyx);
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-onyx);
+  color: #fff;
+  font-family: var(--font-body);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--accent-red);
+  color: #fff;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+.clip-diagonal-bottom {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 3vw), 0 100%);
+}
+
+.clip-diagonal-top {
+  clip-path: polygon(0 3vw, 100% 0, 100% 100%, 0 100%);
+}
+
+.text-glow-red {
+  text-shadow: 0 0 24px rgba(225, 6, 0, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
